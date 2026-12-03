@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ff5a1f'/%3E%3C/svg%3E">
+<title>Ember Coast Grand Prix — a tiny top-down racer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d1b2a; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: "Trebuchet MS", Verdana, sans-serif; color: #e8eef4; }
+  #wrap { position: relative; width: 960px; max-width: 98vw; }
+  canvas { display: block; width: 100%; height: auto; background: #2e7d32;
+           border: 3px solid #1b263b; border-radius: 10px;
+           box-shadow: 0 10px 40px rgba(0,0,0,.55); }
+  #help { margin-top: 8px; font-size: 13px; color: #9fb3c8; text-align: center; line-height: 1.5; }
+  #help b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+</div>
+<div id="help">
+  <b>Ember Coast Grand Prix</b> — 3 laps around the coast circuit, 4 cars, fastest total time wins.<br>
+  <b>↑ / W</b> accelerate &nbsp;·&nbsp; <b>↓ / S</b> brake &amp; reverse &nbsp;·&nbsp; <b>← → / A D</b> steer &nbsp;·&nbsp;
+  <b>Space</b> handbrake &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> sound &nbsp;·&nbsp; <b>O</b> autopilot demo<br>
+  Stay on the asphalt — grass and sand slow you down, oil slicks spin you, tyre stacks bite.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
